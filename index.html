@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Решение задачи коммивояжёра</title>
+<meta name="description" content="Задача коммивояжёра: метод ветвей и границ (алгоритм Литтла). Введите матрицу расстояний и получите оптимальный маршрут с ходом решения.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Решение задачи коммивояжёра</h1>
+  <p class="lead">Метод ветвей и границ (алгоритм Литтла). Работает прямо в браузере, ничего не отправляется на сервер.</p>
+
+  <div class="panel">
+    <label class="field" for="matrix">
+      Матрица расстояний: каждая строка с новой строки, числа через пробел
+      <span class="hint">Строка i, столбец j — расстояние из города i в город j. Диагональ и запрещённые дуги пишите как «-». Матрица может быть несимметричной.</span>
+    </label>
+    <textarea id="matrix" spellcheck="false" autocomplete="off" autocapitalize="off" aria-describedby="status"></textarea>
+    <div class="bar">
+      <button type="button" class="primary" id="solve">Решить</button>
+      <button type="button" data-preset="p42">Задача 15.42</button>
+      <button type="button" data-preset="p43">Задача 15.43</button>
+      <button type="button" data-preset="ex">Пример</button>
+      <button type="button" id="clear">Очистить</button>
+      <label class="opt"><input type="checkbox" id="mats"> матрицы в ходе решения</label>
+    </div>
+  </div>
+
+  <div id="out" aria-live="polite"></div>
+  <noscript><p class="error">Для работы калькулятора нужен включённый JavaScript.</p></noscript>
+
+  <footer>Подсказка: Ctrl + Enter решает задачу. Дробные числа можно писать с точкой или запятой (до 4 знаков).</footer>
+</div>
+
+<script src="js/solver.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
